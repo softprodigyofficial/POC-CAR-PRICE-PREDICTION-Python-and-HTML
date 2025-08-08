@@ -1,0 +1,13 @@
+certifi
+click
+Flask
+itsdangerous
+Jinja2
+joblib
+MarkupSafe
+numpy
+scipy
+threadpoolctl
+Werkzeug
+wincertstore
+gunicorn
